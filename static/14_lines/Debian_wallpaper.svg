@@ -9,7 +9,7 @@
     </linearGradient>
   </defs>
   <path fill="#333" d="M-3300-3300h6600v6600h-6600z"/>
-  <g transform="matrix(1 0 0 -1 95 -70)" fill="none" filter="url(#a)" stroke="url(#b)" stroke-width="25">
+  <g transform="matrix(.3 0 0 -.3 0 0)" fill="none" filter="url(#a)" stroke="url(#b)" stroke-width="25">
     <circle r="187.5" stroke-dasharray="621.8 556.3" stroke-dashoffset="-163.6"/>
     <circle r="225" stroke-dasharray="333.8 1080" stroke-dashoffset="-824.7"/>
     <circle r="262.5" stroke-dasharray="504 1145.4" stroke-dashoffset="-1053.7"/>
