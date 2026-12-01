@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="background-color:#a80030" viewBox="-892 -829 1612 1816">
   <style>
-    @keyframes dataStream{0%,20%{stroke-width:25;stroke-dasharray:var(--base-dash);stroke-dashoffset:var(--base-offset)}40%,60%{stroke-width:0;stroke-dasharray:0 var(--circumference);stroke-dashoffset:calc(var(--base-offset) - (var(--circumference)*var(--speed-mult)*.5))}80%,to{stroke-width:25;stroke-dasharray:var(--base-dash);stroke-dashoffset:calc(var(--base-offset) - (var(--circumference)*var(--speed-mult)))}}.pulse-track{--circumference:calc(2*pi*var(--r)*1px);animation:dataStream 10s cubic-bezier(.7,0,.3,1) infinite;transform-origin:center}.fast,.slow{--speed-mult:-3}
+    @keyframes dataStream{0%,20%{stroke-width:25;stroke-dasharray:var(--base-dash);stroke-dashoffset:var(--base-offset)}40%,60%{stroke-width:0;stroke-dasharray:0 var(--circumference);stroke-dashoffset:calc(var(--base-offset) - (var(--circumference)*var(--speed-mult)*.5))}80%,to{stroke-width:25;stroke-dasharray:var(--base-dash);stroke-dashoffset:calc(var(--base-offset) - (var(--circumference)*var(--speed-mult)))}}.pulse-track{--circumference:calc(2*pi*var(--r)*1px);animation:dataStream 10s cubic-bezier(.7,0,.3,1) infinite;transform-origin:center}.slow{--speed-mult:-2}.fast{--speed-mult:-3}
   </style>
   <path fill="#a80030" d="M-1300-1300h2600v2600h-2600z"/>
   <g fill="none" stroke="#fff" transform="scale(1 -1)">
@@ -17,6 +17,6 @@
     <circle r="562.5" class="pulse-track slow" style="animation-delay:-5.5s;--r:562.5;--base-dash:932.7px 2601.7px;--base-offset:-1276.3px;stroke-dasharray:var(--base-dash);stroke-dashoffset:var(--base-offset)"/>
     <circle r="600" class="pulse-track fast" style="animation-delay:-5.45s;--r:600;--base-dash:471.2px 3298.7px;--base-offset:-2042.0px;stroke-dasharray:var(--base-dash);stroke-dashoffset:var(--base-offset)"/>
     <circle r="637.5" class="pulse-track slow" style="animation-delay:-5.4s;--r:637.5;--base-dash:389.4px 3616.5px;--base-offset:-2446.1px;stroke-dasharray:var(--base-dash);stroke-dashoffset:var(--base-offset)"/>
-    <circle r="675" class="pulse-track fast" style="animation-delay:-5.35s;--r:675;--base-dash:353.4px 3887.7px;--base-offset:-2827.4px;stroke-dasharray:var(--base-dash);stroke-dashoffset:var(--base-offset)"/>
+    <circle r="675" class="pulse-track slow" style="animation-delay:-5.35s;--r:675;--base-dash:353.4px 3887.7px;--base-offset:-2827.4px;stroke-dasharray:var(--base-dash);stroke-dashoffset:var(--base-offset)"/>
   </g>
 </svg>
